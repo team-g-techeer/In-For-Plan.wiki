@@ -6,10 +6,10 @@
 
 `
 {
-"email" : "abc", /n
-"password" : " ", /n
-"phone_number" : "010-1234-5678",/n
-"name" : "홍길동", /n
+"email" : "abc",  
+"password" : " ",  
+"phone_number" : "010-1234-5678",  
+"name" : "홍길동",  
 }
 `
 * Response
