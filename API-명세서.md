@@ -5,15 +5,21 @@
 * Request
 
 
-{
-"email" : "abc",  
-"password" : " ",  
-"phone_number" : "010-1234-5678",  
-"name" : "홍길동",  
+{    
+"email" : "abc",    
+"password" : " ",   
+"phone_number" : "010-1234-5678",      
+"name" : "홍길동",     
 }
 
 * Response
 
-`SUCCESS { "code" : 200, "message" : "Success" }`
+SUCCESS {   
+"code" : 200,    
+"message" : "Success"   
+}
 
-`FAIL { "code" : 500, "message" : "Fail" }`
+FAIL {    
+"code" : 500,    
+"message" : "Fail"   
+}
