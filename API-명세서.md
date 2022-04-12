@@ -240,7 +240,7 @@ FAIL {
 
 ### task 생성
 
-`POST /api/v1/boards/{boards-id}/tasks`
+`POST /api/v1/boards/{board-id}/tasks`
 * Request
 
 
@@ -250,6 +250,280 @@ FAIL {
 "start_date" : "0000-00-00",
 "end_date" : "0000-00-00",    
 }
+
+* Response
+
+SUCCESS {   
+"code" : 200,    
+"message" : "Success"   
+}
+
+FAIL {    
+"code" : 500,    
+"message" : "Fail"   
+}
+
+
+### task 수정
+
+`PUT /api/v1/boards/{boards-id}/tasks/{task-id}`
+* Request
+
+
+{    
+"title" : "do sth",
+"description" : "techeer meeting",
+"start_date" : "0000-00-00",
+"end_date" : "0000-00-00",    
+}
+
+* Response
+
+SUCCESS {   
+"code" : 200,    
+"message" : "Success"   
+}
+
+FAIL {    
+"code" : 500,    
+"message" : "Fail"   
+}
+
+
+### task 삭제
+
+`DELETE /api/v1/boards/{boards-id}/tasks/{task-id}`
+* Request
+
+
+{    
+"title" : "do sth",
+"description" : "techeer meeting",
+"start_date" : "0000-00-00",
+"end_date" : "0000-00-00",    
+}
+
+* Response
+
+SUCCESS {   
+"code" : 200,    
+"message" : "Success"   
+}
+
+FAIL {    
+"code" : 500,    
+"message" : "Fail"   
+}
+
+
+### 보드 내 검색
+
+`GET /api/v1/boards/{boards-id}/{search-word}`
+
+* Response
+
+SUCCESS {   
+"code" : 200,    
+"message" : "Success"   
+}
+
+FAIL {    
+"code" : 500,    
+"message" : "Fail"   
+}
+
+
+### 특정 보드 조회
+
+`GET /api/v1/boards/{boards-id}`
+
+* Response
+
+SUCCESS {   
+"code" : 200,    
+"message" : "Success"   
+}
+
+FAIL {    
+"code" : 500,    
+"message" : "Fail"   
+}
+
+### 멤버 추가 ????????
+
+`POST /api/v1/boards/{boards-id}/members`
+* Request
+
+
+{    
+"title" : "do sth",
+"description" : "techeer meeting",
+"start_date" : "0000-00-00",
+"end_date" : "0000-00-00",    
+}
+
+* Response
+
+SUCCESS {   
+"code" : 200,    
+"message" : "Success"   
+}
+
+FAIL {    
+"code" : 500,    
+"message" : "Fail"   
+}
+
+
+### 캘린더 일정 등록
+
+`POST /api/v1/calendar`
+* Request
+
+
+{    
+"title" : "do sth",
+"description" : "techeer meeting",
+"start_date" : "0000-00-00",
+"end_date" : "0000-00-00",    
+}
+
+* Response
+
+SUCCESS {   
+"code" : 200,    
+"message" : "Success"   
+}
+
+FAIL {    
+"code" : 500,    
+"message" : "Fail"   
+}
+
+
+### 할 일 등록
+
+`POST /api/v1/todo/tasks`
+* Request
+
+
+{    
+"title" : "do sth",
+"description" : "techeer meeting",
+"start_date" : "0000-00-00",
+"end_date" : "0000-00-00",    
+}
+
+* Response
+
+SUCCESS {   
+"code" : 200,    
+"message" : "Success"   
+}
+
+FAIL {    
+"code" : 500,    
+"message" : "Fail"   
+}
+
+
+### 할 일 수정
+
+`PUT /api/v1/todo/tasks/{task-id}`
+* Request
+
+
+{    
+"title" : "do sth",
+"description" : "techeer meeting",
+"start_date" : "0000-00-00",
+"end_date" : "0000-00-00",    
+}
+
+* Response
+
+SUCCESS {   
+"code" : 200,    
+"message" : "Success"   
+}
+
+FAIL {    
+"code" : 500,    
+"message" : "Fail"   
+}
+
+
+### 할 일 삭제
+
+`DELETE /api/v1/todo/tasks/{task-id}`
+
+* Response
+
+SUCCESS {   
+"code" : 200,    
+"message" : "Success"   
+}
+
+FAIL {    
+"code" : 500,    
+"message" : "Fail"   
+}
+
+
+### 할 일 전체 조회
+
+`GET /api/v1/todo`
+* Request
+
+
+{    
+"title" : "do sth",
+"description" : "techeer meeting",
+"start_date" : "0000-00-00",
+"end_date" : "0000-00-00",    
+}
+
+* Response
+
+SUCCESS {   
+"code" : 200,    
+"message" : "Success"   
+}
+
+FAIL {    
+"code" : 500,    
+"message" : "Fail"   
+}
+
+
+### 특정 할 일 조회
+
+`GET /api/v1/todo/tasks/{task-id}`
+* Request
+
+
+{    
+"title" : "do sth",
+"description" : "techeer meeting",
+"start_date" : "0000-00-00",
+"end_date" : "0000-00-00",    
+}
+
+* Response
+
+SUCCESS {   
+"code" : 200,    
+"message" : "Success"   
+}
+
+FAIL {    
+"code" : 500,    
+"message" : "Fail"   
+}
+
+### 할 일 검색
+
+`GET /api/v1/todo/{search-word}`
 
 * Response
 
