@@ -128,6 +128,8 @@ SUCCESS { "code" : 200, "password" : "" ?? }
 FAIL { "code" : 500, "message" : "No User" }
 ```
 
+
+
 ## 칸반보드
 ### 보드 생성
 
@@ -390,6 +392,8 @@ SUCCESS { "code" : 200, "message" : "Success" }
 FAIL { "code" : 500, "message" : "Fail" }
 ```
 
+
+
 ## 캘린더
 ### 캘린더 일정 등록
 
@@ -417,6 +421,8 @@ SUCCESS { "code" : 200, "message" : "Success" }
 ```json
 FAIL { "code" : 500, "message" : "Fail" }
 ```
+
+
 
 ## Todo
 ### 할 일 등록
