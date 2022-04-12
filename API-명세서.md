@@ -1,7 +1,10 @@
 ## 회원
 ### 회원가입
 
-`POST /api/v1/users/signup`
+```json
+POST /api/v1/users/signup
+```
+
 * Request
 
 ```json
@@ -15,15 +18,19 @@
 
 * Response
 
+```json
 SUCCESS {   
 "code" : 200,    
 "message" : "Success"   
 }
+```
 
+```json
 FAIL {    
 "code" : 500,    
 "message" : "Fail"   
 }
+```
 
 ### 로그인
 
