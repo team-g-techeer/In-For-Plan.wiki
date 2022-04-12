@@ -37,11 +37,12 @@ POST /api/v1/users/login
 
 * Request
 
-
+```json
 {    
 "email" : "abc",    
 "password" : " ", 
 }
+```
 
 * Response
 
@@ -63,13 +64,14 @@ POST /api/v1/users/logout
 
 * Request
 
-
+```json
 {    
 "email" : "abc",    
 "password" : " ",   
 "phone_number" : "010-1234-5678",      
 "name" : "홍길동",     
 }
+```
 
 * Response
 
@@ -91,11 +93,12 @@ POST /api/v1/users/{userid}
 
 * Request
 
-
+```json
 {       
 "phone_number" : "010-1234-5678",      
 "name" : "홍길동", ??    
 }
+```
 
 * Response
 
@@ -117,11 +120,12 @@ POST /api/v1/users/password
 
 * Request
 
-
+```json
 {    
 "email" : "abc",    
 "phone_number" : "010-1234-5678",      
 }
+```
 
 * Response
 
@@ -143,10 +147,11 @@ POST /api/v1/boards
 
 * Request
 
-
+```json
 {    
 "title" : "abc",    
 }
+```
 
 * Response
 
@@ -168,10 +173,11 @@ PUT /api/v1/boards/{board-id}
 
 * Request
 
-
+```json
 {    
 "title" : "def",
 }
+```
 
 * Response
 
@@ -211,10 +217,11 @@ POST /api/v1/boards/{board-id}/lists
 
 * Request
 
-
+```json
 {    
 "title" : "done",    
 }
+```
 
 * Response
 
@@ -236,10 +243,11 @@ PUT /api/v1/boards/{board-id}/lists/{list-id}
 
 * Request
 
-
+```json
 {    
 "title" : "doing",    
 }
+```
 
 * Response
 
@@ -279,13 +287,14 @@ POST /api/v1/boards/{board-id}/tasks
 
 * Request
 
-
+```json
 {    
 "title" : "do sth",
 "description" : "techeer meeting",
 "start_date" : "0000-00-00",
 "end_date" : "0000-00-00",    
 }
+```
 
 * Response
 
@@ -308,13 +317,14 @@ PUT /api/v1/boards/{boards-id}/tasks/{task-id}
 
 * Request
 
-
+```json
 {    
 "title" : "do sth",
 "description" : "techeer meeting",
 "start_date" : "0000-00-00",
 "end_date" : "0000-00-00",    
 }
+```
 
 * Response
 
@@ -334,16 +344,6 @@ FAIL {
 ```python
 DELETE /api/v1/boards/{boards-id}/tasks/{task-id}
 ```
-
-* Request
-
-
-{    
-"title" : "do sth",
-"description" : "techeer meeting",
-"start_date" : "0000-00-00",
-"end_date" : "0000-00-00",    
-}
 
 * Response
 
@@ -403,13 +403,14 @@ POST /api/v1/boards/{boards-id}/members
 
 * Request
 
-
+```json
 {    
 "title" : "do sth",
 "description" : "techeer meeting",
 "start_date" : "0000-00-00",
 "end_date" : "0000-00-00",    
 }
+```
 
 * Response
 
@@ -432,13 +433,14 @@ POST /api/v1/calendar
 
 * Request
 
-
+```json
 {    
 "title" : "do sth",
 "description" : "techeer meeting",
 "start_date" : "0000-00-00",
 "end_date" : "0000-00-00",    
 }
+```
 
 * Response
 
@@ -461,13 +463,14 @@ POST /api/v1/todo/tasks
 
 * Request
 
-
+```json
 {    
 "title" : "do sth",
 "description" : "techeer meeting",
 "start_date" : "0000-00-00",
 "end_date" : "0000-00-00",    
 }
+```
 
 * Response
 
@@ -490,13 +493,14 @@ PUT /api/v1/todo/tasks/{task-id}
 
 * Request
 
-
+```json
 {    
 "title" : "do sth",
 "description" : "techeer meeting",
 "start_date" : "0000-00-00",
 "end_date" : "0000-00-00",    
 }
+```
 
 * Response
 
@@ -538,13 +542,14 @@ GET /api/v1/todo
 
 * Request
 
-
+```json
 {    
 "title" : "do sth",
 "description" : "techeer meeting",
 "start_date" : "0000-00-00",
 "end_date" : "0000-00-00",    
 }
+```
 
 * Response
 
@@ -564,16 +569,6 @@ FAIL {
 ```python
 GET /api/v1/todo/tasks/{task-id}
 ```
-
-* Request
-
-
-{    
-"title" : "do sth",
-"description" : "techeer meeting",
-"start_date" : "0000-00-00",
-"end_date" : "0000-00-00",    
-}
 
 * Response
 
