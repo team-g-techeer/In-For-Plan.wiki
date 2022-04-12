@@ -130,10 +130,10 @@ FAIL { "code" : 500, "message" : "No User" }
 
 
 ## 칸반보드
-### 보드 생성
+### 프로젝트 생성
 
 ```python
-POST /api/v1/boards
+POST /api/v1/projects
 ```
 
 * Request
@@ -154,10 +154,10 @@ SUCCESS { "code" : 200, "message" : "Success" }
 FAIL { "code" : 500, "message" : "Fail" }
 ```
 
-### 보드 수정
+### 프로젝트 수정
 
 ```python
-PUT /api/v1/boards/{board-id}
+PUT /api/v1/projects/{project-id}
 ```
 
 * Request
@@ -178,10 +178,10 @@ SUCCESS { "code" : 200, "message" : "Success" }
 FAIL { "code" : 500, "message" : "Fail" }
 ```
 
-### 보드 삭제
+### 프로젝트 삭제
 
 ```python
-DELETE /api/v1/boards/{board-id}
+DELETE /api/v1/projects/{project-id}
 ```
 
 * Response
@@ -197,7 +197,7 @@ FAIL { "code" : 500, "message" : "Fail" }
 ### 리스트 생성
 
 ```python
-POST /api/v1/boards/{board-id}/lists
+POST /api/v1/projects/{project-id}/lists
 ```
 
 * Request
@@ -221,7 +221,7 @@ FAIL { "code" : 500, "message" : "Fail" }
 ### 리스트 수정
 
 ```python
-PUT /api/v1/boards/{board-id}/lists/{list-id}
+PUT /api/v1/projects/{project-id}/lists/{list-id}
 ```
 
 * Request
@@ -245,7 +245,7 @@ FAIL { "code" : 500, "message" : "Fail" }
 ### 리스트 삭제
 
 ```python
-DELETE /api/v1/boards/{board-id}/lists/{list-id}
+DELETE /api/v1/projects/{project-id}/lists/{list-id}
 ```
 
 * Response
@@ -261,7 +261,7 @@ FAIL { "code" : 500, "message" : "Fail" }
 ### task 생성
 
 ```python
-POST /api/v1/boards/{board-id}/tasks
+POST /api/v1/projects/{project-id}/tasks
 ```
 
 * Request
@@ -289,7 +289,7 @@ FAIL { "code" : 500, "message" : "Fail" }
 ### task 수정
 
 ```python
-PUT /api/v1/boards/{boards-id}/tasks/{task-id}
+PUT /api/v1/projects/{project-id}/tasks/{task-id}
 ```
 
 * Request
@@ -317,7 +317,7 @@ FAIL { "code" : 500, "message" : "Fail" }
 ### task 삭제
 
 ```python
-DELETE /api/v1/boards/{boards-id}/tasks/{task-id}
+DELETE /api/v1/projects/{project-id}/tasks/{task-id}
 ```
 
 * Response
@@ -331,10 +331,10 @@ FAIL { "code" : 500, "message" : "Fail" }
 ```
 
 
-### 보드 내 검색
+### 프로젝트 내 검색
 
 ```python
-GET /api/v1/boards/{boards-id}/{search-word}
+GET /api/v1/projects/{project-id}/{search-word}
 ```
 
 * Response
@@ -351,7 +351,7 @@ FAIL { "code" : 500, "message" : "Fail" }
 ### 특정 보드 조회
 
 ```python
-GET /api/v1/boards/{boards-id}
+GET /api/v1/projects/{project-id}
 ```
 
 * Response
@@ -367,7 +367,7 @@ FAIL { "code" : 500, "message" : "Fail" }
 ### 멤버 추가 ????????
 
 ```python
-POST /api/v1/boards/{boards-id}/members
+POST /api/v1/projects/{project-id}/members
 ```
 
 * Request
