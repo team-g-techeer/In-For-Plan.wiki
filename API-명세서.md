@@ -31,7 +31,10 @@ FAIL {
 
 ### 로그인
 
-`POST /api/v1/users/login`
+```python
+POST /api/v1/users/login
+```
+
 * Request
 
 
@@ -54,7 +57,10 @@ FAIL {
 
 ### 로그아웃
 
-`POST /api/v1/users/logout`
+```python
+POST /api/v1/users/logout
+```
+
 * Request
 
 
@@ -79,7 +85,10 @@ FAIL {
 
 ### 아이디찾기
 
-`POST /api/v1/users/{userid}`
+```python
+POST /api/v1/users/{userid}
+```
+
 * Request
 
 
@@ -102,7 +111,10 @@ FAIL {
 
 ### 비밀번호찾기
 
-`POST /api/v1/users/password`
+```python
+POST /api/v1/users/password
+```
+
 * Request
 
 
@@ -125,7 +137,10 @@ FAIL {
 
 ### 보드 생성
 
-`POST /api/v1/boards`
+```python
+POST /api/v1/boards
+```
+
 * Request
 
 
@@ -147,7 +162,10 @@ FAIL {
 
 ### 보드 수정
 
-`PUT /api/v1/boards/{board-id}`
+```python
+PUT /api/v1/boards/{board-id}
+```
+
 * Request
 
 
@@ -169,7 +187,9 @@ FAIL {
 
 ### 보드 삭제
 
-`DELETE /api/v1/boards/{board-id}`
+```python
+DELETE /api/v1/boards/{board-id}
+```
 
 * Response
 
@@ -185,7 +205,10 @@ FAIL {
 
 ### 리스트 생성
 
-`POST /api/v1/boards/{board-id}/lists`
+```python
+POST /api/v1/boards/{board-id}/lists
+```
+
 * Request
 
 
@@ -207,7 +230,10 @@ FAIL {
 
 ### 리스트 수정
 
-`PUT /api/v1/boards/{board-id}/lists/{list-id}`
+```python
+PUT /api/v1/boards/{board-id}/lists/{list-id}
+```
+
 * Request
 
 
@@ -229,7 +255,9 @@ FAIL {
 
 ### 리스트 삭제
 
-`DELETE /api/v1/boards/{board-id}/lists/{list-id}`
+```python
+DELETE /api/v1/boards/{board-id}/lists/{list-id}
+```
 
 * Response
 
@@ -245,7 +273,10 @@ FAIL {
 
 ### task 생성
 
-`POST /api/v1/boards/{board-id}/tasks`
+```python
+POST /api/v1/boards/{board-id}/tasks
+```
+
 * Request
 
 
@@ -271,7 +302,10 @@ FAIL {
 
 ### task 수정
 
-`PUT /api/v1/boards/{boards-id}/tasks/{task-id}`
+```python
+PUT /api/v1/boards/{boards-id}/tasks/{task-id}
+```
+
 * Request
 
 
@@ -297,7 +331,10 @@ FAIL {
 
 ### task 삭제
 
-`DELETE /api/v1/boards/{boards-id}/tasks/{task-id}`
+```python
+DELETE /api/v1/boards/{boards-id}/tasks/{task-id}
+```
+
 * Request
 
 
@@ -323,7 +360,9 @@ FAIL {
 
 ### 보드 내 검색
 
-`GET /api/v1/boards/{boards-id}/{search-word}`
+```python
+GET /api/v1/boards/{boards-id}/{search-word}
+```
 
 * Response
 
@@ -340,7 +379,9 @@ FAIL {
 
 ### 특정 보드 조회
 
-`GET /api/v1/boards/{boards-id}`
+```python
+GET /api/v1/boards/{boards-id}
+```
 
 * Response
 
@@ -356,7 +397,10 @@ FAIL {
 
 ### 멤버 추가 ????????
 
-`POST /api/v1/boards/{boards-id}/members`
+```python
+POST /api/v1/boards/{boards-id}/members
+```
+
 * Request
 
 
@@ -382,7 +426,10 @@ FAIL {
 
 ### 캘린더 일정 등록
 
-`POST /api/v1/calendar`
+```python
+POST /api/v1/calendar
+```
+
 * Request
 
 
@@ -408,7 +455,10 @@ FAIL {
 
 ### 할 일 등록
 
-`POST /api/v1/todo/tasks`
+```python
+POST /api/v1/todo/tasks
+```
+
 * Request
 
 
@@ -434,7 +484,10 @@ FAIL {
 
 ### 할 일 수정
 
-`PUT /api/v1/todo/tasks/{task-id}`
+```python
+PUT /api/v1/todo/tasks/{task-id}
+```
+
 * Request
 
 
@@ -460,7 +513,9 @@ FAIL {
 
 ### 할 일 삭제
 
-`DELETE /api/v1/todo/tasks/{task-id}`
+```python
+DELETE /api/v1/todo/tasks/{task-id}
+```
 
 * Response
 
@@ -477,7 +532,10 @@ FAIL {
 
 ### 할 일 전체 조회
 
-`GET /api/v1/todo`
+```python
+GET /api/v1/todo
+```
+
 * Request
 
 
@@ -503,7 +561,10 @@ FAIL {
 
 ### 특정 할 일 조회
 
-`GET /api/v1/todo/tasks/{task-id}`
+```python
+GET /api/v1/todo/tasks/{task-id}
+```
+
 * Request
 
 
@@ -528,7 +589,9 @@ FAIL {
 
 ### 할 일 검색
 
-`GET /api/v1/todo/{search-word}`
+```python
+GET /api/v1/todo/{search-word}
+```
 
 * Response
 
