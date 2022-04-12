@@ -140,14 +140,15 @@ POST /api/v1/projects
 
 ```json
 {    
-"title" : "abc",    
+"title" : "abc",   
+"member" : "a@a.com", "b@b.com",
 }
 ```
 
 * Response
 
 ```json
-SUCCESS { "code" : 200, "message" : "Success" }
+SUCCESS { "code" : 201, "message" : "Success" }
 ```
 
 ```json
@@ -165,6 +166,7 @@ PUT /api/v1/projects/{project-id}
 ```json
 {    
 "title" : "def",
+"member" : "a@a.com", "b@b.com", "c@c.com",
 }
 ```
 
@@ -204,14 +206,14 @@ POST /api/v1/projects/{project-id}/lists
 
 ```json
 {    
-"title" : "done",    
+"list_name" : "done",    
 }
 ```
 
 * Response
 
 ```json
-SUCCESS { "code" : 200, "message" : "Success" }
+SUCCESS { "code" : 201, "message" : "Success" }
 ```
 
 ```json
@@ -228,7 +230,7 @@ PUT /api/v1/projects/{project-id}/lists/{list-id}
 
 ```json
 {    
-"title" : "doing",    
+"list_name" : "doing",    
 }
 ```
 
@@ -268,17 +270,20 @@ POST /api/v1/projects/{project-id}/tasks
 
 ```json
 {    
-"title" : "do sth",
+"task_name" : "do sth",
 "description" : "techeer meeting",
 "start_date" : "0000-00-00",
-"end_date" : "0000-00-00",    
+"end_date" : "0000-00-00",   
+"label" : "yellow", "red",
+"member" : "a@a.com",
+"attachment" : "url",
 }
 ```
 
 * Response
 
 ```json
-SUCCESS { "code" : 200, "message" : "Success" }
+SUCCESS { "code" : 201, "message" : "Success" }
 ```
 
 ```json
@@ -296,10 +301,13 @@ PUT /api/v1/projects/{project-id}/tasks/{task-id}
 
 ```json
 {    
-"title" : "do sth",
-"description" : "techeer meeting",
+"title" : "techeer meeting",
+"description" : "deciding what to do~",
 "start_date" : "0000-00-00",
 "end_date" : "0000-00-00",    
+"label" : "yellow", "red",
+"member" : "a@a.com", "c@c.com"
+"attachment" : "url",
 }
 ```
 
