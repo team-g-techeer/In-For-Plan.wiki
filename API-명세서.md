@@ -19,11 +19,12 @@ POST /api/v1/users/signup
 * Response
 
 ```json
-SUCCESS { "code" : 200, "message" : "Success" }
+SUCCESS { "code" : 201, "message" : "Success" }
 ```
 
 ```json
-FAIL { "code" : 500, "message" : "Fail" }
+FAIL { "code" : 400, "message" : "Fail" },
+FAIL { "code" : 409, "message" : "already exist" } #메일 주소가 이미 있는 경우
 ```
 
 ### 로그인
@@ -48,7 +49,7 @@ SUCCESS { "code" : 200, "message" : "Success" }
 ```
 
 ```json
-FAIL { "code" : 500, "message" : "Fail" }
+FAIL { "code" : 400, "message" : "email or password is incorrect" }
 ```
 
 ### 로그아웃
@@ -62,9 +63,7 @@ POST /api/v1/users/logout
 ```json
 {    
 "email" : "abc",    
-"password" : " ",   
-"phone_number" : "010-1234-5678",      
-"name" : "홍길동",     
+"user-token" : " ",
 }
 ```
 
