@@ -1,7 +1,7 @@
 ## 회원
 ### 회원가입
 
-```json
+```python
 POST /api/v1/users/signup
 ```
 
@@ -19,10 +19,7 @@ POST /api/v1/users/signup
 * Response
 
 ```json
-SUCCESS {   
-"code" : 200,    
-"message" : "Success"   
-}
+SUCCESS { "code" : 200, "message" : "Success" }
 ```
 
 ```json
