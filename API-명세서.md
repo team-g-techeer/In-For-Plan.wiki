@@ -365,7 +365,10 @@ GET /api/v1/projects/{project-id}/{search-word}
 * Response
 
 ```json
-SUCCESS { "code" : 200, "message" : "Success" }
+SUCCESS { 
+"code" : 200, 
+"message" : "Success",
+"result" : ""}
 ```
 
 ```json
@@ -387,7 +390,7 @@ SUCCESS {
 "code" : 200, 
 "message" : "Success",
 "result" : {
-"title" : "techeer meeting"
+    "title" : "techeer meeting"
 }
 }
 ```
@@ -412,7 +415,8 @@ POST /api/v1/todo/tasks
 "title" : "do sth",
 "description" : "techeer meeting",
 "start_date" : "0000-00-00",
-"end_date" : "0000-00-00",    
+"end_date" : "0000-00-00", 
+"is_check" : "0", #false(not done)
 }
 ```
 
@@ -440,7 +444,9 @@ PUT /api/v1/todo/tasks/{task-id}
 "title" : "do sth",
 "description" : "techeer meeting",
 "start_date" : "0000-00-00",
-"end_date" : "0000-00-00",    
+"end_date" : "0000-00-00",  
+"is_check" : "1", #true(done)
+  
 }
 ```
 
@@ -478,21 +484,19 @@ FAIL { "code" : 500, "message" : "Fail" }
 GET /api/v1/todo
 ```
 
-* Request
-
-```json
-{    
-"title" : "do sth",
-"description" : "techeer meeting",
-"start_date" : "0000-00-00",
-"end_date" : "0000-00-00",    
-}
-```
-
 * Response
 
 ```json
-SUCCESS { "code" : 200, "message" : "Success" }
+SUCCESS { 
+"code" : 200, 
+"message" : "Success",
+"result" :
+    "title" : " ",
+    "description" : " ",
+    "end_date" : " ",
+    "is_check" : " "
+}
+}
 ```
 
 ```json
@@ -516,7 +520,8 @@ SUCCESS {
 "task_name" : "techeer meeting",
 "description" : "blah",
 "start_date" : "0000-00-00",
-"end_date" : "0000-00-00", 
+"end_date" : "0000-00-00",
+"is_check" : "0", 
 }
 ```
 
@@ -533,7 +538,11 @@ GET /api/v1/todo/{search-word}
 * Response
 
 ```json
-SUCCESS { "code" : 200, "message" : "Success" }
+SUCCESS { 
+"code" : 200, 
+"message" : "Success",
+"result" : " ", 
+}
 ```
 
 ```json
