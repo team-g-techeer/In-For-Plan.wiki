@@ -196,6 +196,23 @@ SUCCESS { "code" : 200, "message" : "Success" }
 FAIL { "code" : 500, "message" : "Fail" }
 ```
 
+### 특정 프로젝트 조회
+
+```python
+GET /api/v1/projects/{project-id}
+```
+
+* Response
+
+```json
+SUCCESS { "code" : 200, "message" : "Success" }
+```
+
+```json
+FAIL { "code" : 500, "message" : "Fail" }
+```
+
+
 ### 리스트 생성
 
 ```python
@@ -356,73 +373,23 @@ FAIL { "code" : 500, "message" : "Fail" }
 ```
 
 
-### 특정 보드 조회
-
-```python
-GET /api/v1/projects/{project-id}
-```
-
-* Response
-
-```json
-SUCCESS { "code" : 200, "message" : "Success" }
-```
-
-```json
-FAIL { "code" : 500, "message" : "Fail" }
-```
-
-### 멤버 추가 ????????
-
-```python
-POST /api/v1/projects/{project-id}/members
-```
-
-* Request
-
-```json
-{    
-"title" : "do sth",
-"description" : "techeer meeting",
-"start_date" : "0000-00-00",
-"end_date" : "0000-00-00",    
-}
-```
-
-* Response
-
-```json
-SUCCESS { "code" : 200, "message" : "Success" }
-```
-
-```json
-FAIL { "code" : 500, "message" : "Fail" }
-```
-
-
-
 ## 캘린더
 ### 캘린더 일정 등록
 
 ```python
-POST /api/v1/calendar
-```
-
-* Request
-
-```json
-{    
-"title" : "do sth",
-"description" : "techeer meeting",
-"start_date" : "0000-00-00",
-"end_date" : "0000-00-00",    
-}
+GET /api/v1/calendar/{date}
 ```
 
 * Response
 
 ```json
-SUCCESS { "code" : 200, "message" : "Success" }
+SUCCESS { 
+"code" : 200, 
+"message" : "Success",
+"result" : {
+"title" : "techeer meeting"
+}
+}
 ```
 
 ```json
@@ -542,7 +509,15 @@ GET /api/v1/todo/tasks/{task-id}
 * Response
 
 ```json
-SUCCESS { "code" : 200, "message" : "Success" }
+SUCCESS { 
+"code" : 200, 
+"message" : "Success",
+"result" : {
+"task_name" : "techeer meeting",
+"description" : "blah",
+"start_date" : "0000-00-00",
+"end_date" : "0000-00-00", 
+}
 ```
 
 ```json
