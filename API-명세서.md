@@ -12,7 +12,7 @@ POST /api/v1/users/signup
 "email" : "abc",    
 "password" : " ",   
 "phone_number" : "010-1234-5678",      
-"name" : "홍길동",     
+"username" : "홍길동",     
 }
 ```
 
@@ -88,7 +88,7 @@ POST /api/v1/users/{userid}
 ```json
 {       
 "phone_number" : "010-1234-5678",      
-"name" : "홍길동", ??    
+"username" : "홍길동", ??    
 }
 ```
 
